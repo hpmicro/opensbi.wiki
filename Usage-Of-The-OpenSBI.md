@@ -1,4 +1,4 @@
-- First build the OpenSBI, refs 
+- First build the OpenSBI, refs [Build Guidance](https://github.com/hpmicro/opensbi/wiki/How-To-Build-The-OpenSBI)
 - Write the **fw_jump.bin** into flash
 - Use a bootloader to copy the OpenSBI binary into address **FW_TEXT_START**
 - Use a bootloader to init SDRAM and then copy the kernel binary(or other binary running in S mode) to address **FW_JUMP_ADDR** 
